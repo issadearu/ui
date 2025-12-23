@@ -29,7 +29,7 @@ public class ToggleHealthIndicator implements HealthIndicator {
 
   @Override
   public Health health() {
-    //isHealthy = false;    // <-- Uncomment this line
+    // isHealthy = false;    // <-- Uncomment this line
     if (isHealthy) {
       return Health.up().withDetail("message", "Service is healthy").build();
     }
